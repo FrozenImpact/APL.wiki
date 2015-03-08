@@ -1,4 +1,4 @@
-* Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
+**Tehnoloogiad ja kodeerimiskeeled**
 
 Veebilehe osas oleme otsustanud PHP/CSS kasuks, andmebaasi teeme arvatatavasti SQL keeles, kuid sellega alustame hiljem. Esialgu asendavad seda tekstifailid.
 
