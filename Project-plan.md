@@ -10,7 +10,7 @@ Siiamaani on Laimis ja Anni tegelenud rohkem väljanägemisega ja Priit loogikag
 
 https://github.com/FrozenImpact/APL/milestones?with_issues=no
 
-**Plaan**
+#**Plaan**
 
 ###Etapp 1
 
@@ -22,7 +22,7 @@ https://github.com/FrozenImpact/APL/milestones?with_issues=no
 - Rakenduse ülesseadmine testkeskkonda
 - Projektiplaan
 
-Etapp 3
+###Etapp 3
 
 - Autentimine (Facebook)
 - Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
@@ -32,7 +32,7 @@ Etapp 3
 - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
-Etapp 4
+###Etapp 4
 
 - Andmete salvestamine andmebaasi
 - Andmebaasi andmete esitamine (sh. JOIN lause)
@@ -40,11 +40,29 @@ Etapp 4
 - Andmete surumine (data push)
 - Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 
-Etapp 5
+###Etapp 5
 
-Etapp 6
+###Etapp 6
 
 - Automaattestid (tähtajaline, 6. etapp)
 - Jõudlustestid (tähtajaline, 6. etapp)
 
-Etapp 7
+###Etapp 7
+
+- Veebilehitsejate tugi - toetatud veebilehitsejate versioonid peaksid moodustama vähemalt 60% veebilehitsejate levikust töölaual ja mobiilsetes seadmetes (2p)
+Pooled punktid saab kui toeatate vähemalt 2 enimlevinumast 10-st töölauaveebilehitsejate versioonist ja 1 enimlevinud 5st mobiillsete veebilehitsejate versioonist.
+-Aknasuuruste tugi (2p)
+   Täispunktide saamiseks peab olema veebilehe kujundus dünaamiliselt kohanduv (testime ka          http://browsershots.org/)
+- Pooled punktid saab kui on toetatud järgmised ekraanisuurused (8 enimlevinud ekraanisuurust veebi kasutamisek  kasutatavatel seadmetel):
+   1366x768
+   1024x768
+   1280x800
+   768x1024
+   1280x1024
+   1920x1080
+   1440x900
+   320x480
+-Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral) (2p)
+POST, GET, PUT, HEAD jt. käskude korrektne kasutamine (1p)
+- URI-de korrektne kasutamine (1p)
+- Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest) (1p)
