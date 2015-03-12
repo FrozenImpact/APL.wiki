@@ -16,7 +16,7 @@ Realiseerisime php keeles sisselogimise, kommenteerimise, postitused, ning andme
 
 Lisaks laadisime oma projekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
-Tag link: [link](https://github.com/FrozenImpact/APL/wiki/)
+Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/phase2)
 
 #Etapp 3
 
