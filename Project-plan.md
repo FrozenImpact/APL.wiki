@@ -42,6 +42,8 @@ https://github.com/FrozenImpact/APL/milestones?with_issues=no
 
 ###Etapp 5
 
+- Kõik muu, mis tegemata jäi või ei jõudnud, lõpetame siin.
+
 ###Etapp 6
 
 - Automaattestid (tähtajaline, 6. etapp)
