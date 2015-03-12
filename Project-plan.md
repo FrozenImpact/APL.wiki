@@ -9,3 +9,27 @@ Siiamaani on Laimis ja Anni tegelenud rohkem väljanägemisega ja Priit loogikag
 **Tööülesannete jaotus**
 
 https://github.com/FrozenImpact/APL/milestones?with_issues=no
+
+**Plaan**
+
+Etapp 1
+
+- Rakenduse koodirepositooriumi üles seadmine
+- Prototüüp
+
+Etapp 2
+
+- Rakenduse ülesseadmine testkeskkonda
+- Projektiplaan
+
+Etapp 3
+
+- Autentimine (Facebook)
+
+Etapp 4
+
+Etapp 5
+
+Etapp 6
+
+Etapp 7
