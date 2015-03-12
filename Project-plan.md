@@ -63,6 +63,6 @@ Pooled punktid saab kui toeatate vähemalt 2 enimlevinumast 10-st töölauaveebi
    1440x900
    320x480
 -Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral) (2p)
-POST, GET, PUT, HEAD jt. käskude korrektne kasutamine (1p)
+   POST, GET, PUT, HEAD jt. käskude korrektne kasutamine (1p)
 - URI-de korrektne kasutamine (1p)
 - Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita (käitumine võib erineda javascripti toe korral käitumisest) (1p)
