@@ -20,6 +20,20 @@ Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/phase2)
 
 #Etapp 3
 
+✓Autentimine (Facebook)
+
+✓ Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
+✓ AJAX kasutamine
+
+✓ Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+
+✓ AJAX viited (bookmarks)
+
+✓Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+
+✓ Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+
 #Etapp 4
 
 #Etapp 5
