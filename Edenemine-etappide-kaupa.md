@@ -20,19 +20,39 @@ Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/phase2)
 
 #Etapp 3
 
+Kolmandaks etapiks pidid [projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) olema implementeeritud järgnevad nähtused:
+
 ✓Autentimine (Facebook)
+
+Seda võib näha, vajutades sisselogimisedialoogil nuppu "Facebook", seejärel päritakse facebookist isiku nimi, kui ta annab juurdepääsu ja tehakse php session variable, sarnaselt sellele, kui püüda sisse logida meie lehe kontoga. Niiviisi pakume kasutajakonto tegemisele alternatiivi.
 
 ✓ Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 
+Õppeainete nimekirja filtreerimine paremal all toimub iga kord, kui kasutaja laseb nupu üles (onKeyUp), samamoodi ka üle saidi otsingu teostamine, kasutajale pakutakse kolme kõige täpsemat tulemust, ilma lehte uuesti laadimata. Hetkel asendab andmebaasi tekstifail, seetõttu pole andmed järjestatud eriti nutikalt, kuid SQL lausega on seda teha kerge, ning pole vajadust nii keeruliselt tekstifaile töödelda, sest see ei jääks nagunii lõplikusse versiooni sisse.
+
 ✓ AJAX kasutamine
+
+Peaaegu kõik javascript on AJAX, seda võib koodis näha index.php faili päises. Seal on kommenteeritud, mida mingi funktsioon teeb. 
 
 ✓ Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 
+Kommentaari kirjutamisel onKeyUp() korral salvestub kõik küpsisesse. See jätkub ka siis, kui võrguühendus kaob. Samuti hea mustandi mugavaks jäädvustamiseks. Võrguühenduse kadumisel kuvatakse kasutajale ka sellekohane teade. Vt. index.php päis.
+
 ✓ AJAX viited (bookmarks)
+
+Enamasti seisab urli ees index.php, ning GET-iga pika if elseif konstruktsiooniga (index.php alumises otsas) kuvatakse veebilehe põhisisu. Enamus lehtedel seega bookmarkimine ja back nupud töötavad ootuspäraselt. Alles ei jää näiteks paremal all oleva nimekirja filter ja muud sisestatud tekstid. Aga näiteks kommentaare saab kirjutada ka ilma võrguühenduseta, ning pooleliolev mustand jääb alles ka siis, kui lehelt lahkuda ja hiljem bookmarkiga tagasi tulla.
 
 ✓Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 
+Kui vajutada "sätted" nuppu olles välja logitud, kuvatakse kasutajale sisselogimisdialoog, lehel logon.php, kus võib logida sisse meie veebisaidi kontoga, või facebookiga, ning tehes ühte neist, tullakse edasi sätete lehele. Samamoodi juhtub ka kui kirjutada kommentaari ilma sisselogimiseta. Logon.php saab GET päringuga asukoha, ning  pärast sisselogimist tullakse tagasi endisele lehele: index.php + GET info, kus pooleliolev kommentaar on alles, ning tuleb uuesti vajutada nuppu "esita".
+
 ✓ Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+
+Sätete lehekülg, kommenteerimine ja hetkel ka meie näidis-profiilipilt pole nähtav külalistele. Vt. ülemine punkt. Kasutajate andmed võetakse kas facebookist, või siis tekstifailist. Ka kontode loomine töötab, vajutage paremal keskel "Konto loomine". Aga paroolide räsimist pole veel, vaid plain text, seega testimisel soovitame sellega arvestada.
+
+Mida jätkuvalt pole, on SQL andmebaas. Sellest tulenevalt on puudu paljudes kohtades funktsionaalsusest, näiteks saab teha mitu ühe nimega kasutajat, kommentaarid on samad igal foorumi postitusel, postitused on samad igas alamfoorumis, upvote ega downvote ei tee midagi, otsingutulemuste järjekord ei ole ei tähestiku ega kuupäeva alusel jne. Paljud nendest laheneksid praktiliselt iseenesest, kui SQL andmebaas õigesti disainida.
+
+Tag link: 
 
 #Etapp 4
 
