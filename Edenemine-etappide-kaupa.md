@@ -52,6 +52,8 @@ Sätete lehekülg, kommenteerimine ja hetkel ka meie näidis-profiilipilt pole n
 
 Mida jätkuvalt pole, on SQL andmebaas. Sellest tulenevalt on puudu paljudes kohtades funktsionaalsusest, näiteks saab teha mitu ühe nimega kasutajat, kommentaarid on samad igal foorumi postitusel, postitused on samad igas alamfoorumis, upvote ega downvote ei tee midagi, otsingutulemuste järjekord ei ole ei tähestiku ega kuupäeva alusel jne. Paljud nendest laheneksid praktiliselt iseenesest, kui SQL andmebaas õigesti disainida.
 
+Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
+
 Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_3)
 
 #Etapp 4
