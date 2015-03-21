@@ -24,7 +24,7 @@ Kolmandaks etapiks pidid [projektiplaani kohaselt](https://github.com/FrozenImpa
 
 ✓Autentimine (Facebook)
 
-Seda võib näha, vajutades sisselogimisedialoogil nuppu "Facebook", seejärel päritakse facebookist isiku nimi, kui ta annab juurdepääsu ja tehakse php session variable, sarnaselt sellele, kui püüda sisse logida meie lehe kontoga. Niiviisi pakume kasutajakonto tegemisele alternatiivi. TÄHELEPANU: Selleks, et see töötaks, peab url olema midagi sellist: http://localhost:800/.., või siis meie [azure testkeskkond](http://utstudentforum.azurewebsites.net/). rohkem urle pole ma facebookis whitelistinud. Seal on sellega seonduvad võimalused üpriski piiratud, näiteks "127.0.0.1" ei olnud seal akspekteeritav url.
+Seda võib näha, vajutades sisselogimisedialoogil nuppu "Facebook", seejärel päritakse facebookist isiku nimi, kui ta annab juurdepääsu ja tehakse php session variable, sarnaselt sellele, kui püüda sisse logida meie lehe kontoga. Niiviisi pakume kasutajakonto tegemisele alternatiivi. TÄHELEPANU: Selleks, et see töötaks, peab url olema midagi sellist: http://localhost/.., 127.0.0.1 või siis meie [azure testkeskkond](http://utstudentforum.azurewebsites.net/). rohkem urle pole ma facebookis whitelistinud.
 
 ✓ Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 
