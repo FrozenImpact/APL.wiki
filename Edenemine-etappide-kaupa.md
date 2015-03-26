@@ -56,7 +56,10 @@ Lisaks otsustasime, et meie veebileht hakkab olema tumedates värvitoonides, mis
 
 Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
-Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_3)
+~~Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_3)~~
+
+EDIT: Kaitsmisel saime tagasisidet, et meie AJAX viidetest ei piisa, seega tegime paranduse. Nüüd, kui sisestada paremale alla otsingusõna, siis kirjutatakse see ka brauseri aadressiribale vastavaks GET päringuks ja leht on bookmarkitav. Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_3_fix
+)
 
 #Etapp 4
 
