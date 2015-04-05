@@ -89,7 +89,7 @@ Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnes
 
 Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
-Tag link: [link](about:blank)
+Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4)
 
 #Etapp 5
 
