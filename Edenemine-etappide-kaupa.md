@@ -63,6 +63,16 @@ EDIT: Kaitsmisel saime tagasisidet, et meie AJAX viidetest ei piisa, seega tegim
 
 #Etapp 4
 
+✓ Andmete salvestamine andmebaasi
+
+✓ Andmebaasi andmete esitamine (sh. JOIN lause)
+
+✓ Agregeeritud andmete esitamine
+
+- Andmete surumine (data push)
+
+- Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+
 #Etapp 5
 
 #Etapp 6
