@@ -85,7 +85,7 @@ a
 
 a
 
-Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Küll aga lisame need algava nädala jooksul ja lisame need ka siia etapi juurde.
+Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Nendest viimase saame ära teha viimases etapis, kus meil on jõudlustestid ka eraldi eesmärgina välja toodud. Data push aga on üks spetsiifiline feature, mille me lisame küll pärast ametlikku tähtaega, kuid enne etapi kaitsmist. Siis teeme ka uue tagi, ega muuda siia juba kirjutatut, vaid lisame lõppu juurde.
 
 Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
