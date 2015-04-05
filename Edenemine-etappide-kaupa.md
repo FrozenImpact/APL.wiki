@@ -63,15 +63,33 @@ EDIT: Kaitsmisel saime tagasisidet, et meie AJAX viidetest ei piisa, seega tegim
 
 #Etapp 4
 
+Neljandaks etapiks pidid [projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) olema implementeeritud järgnevad nähtused:
+
 ✓ Andmete salvestamine andmebaasi
+
+a
 
 ✓ Andmebaasi andmete esitamine (sh. JOIN lause)
 
+a
+
 ✓ Agregeeritud andmete esitamine
 
-- Andmete surumine (data push)
+a
 
-- Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+✗ Andmete surumine (data push)
+
+a
+
+✗ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+
+a
+
+Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Küll aga lisame need algava nädala jooksul ja lisame need ka siia etapi juurde.
+
+Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
+
+Tag link: [link](about:blank)
 
 #Etapp 5
 
