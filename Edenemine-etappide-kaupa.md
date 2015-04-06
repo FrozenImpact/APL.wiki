@@ -79,13 +79,13 @@ on olemas, funktsioon getCategoriesInPopularityOrder() tagastab agregeeritud and
 
 ✗ Andmete surumine (data push)
 
-a
+Pole veel lõpetatud.
 
-✗ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
+✓ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 
 Kuna Google PageSpeed näitas, et meie lehe desktopi versioon sai 87 punkti 100-st, siis ei hakanud selle järgi muudatusi tegema, sest telefoni versiooni arendamisega me praegu ei tegele.
 
-Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Nendest viimase saame ära teha viimases etapis, kus meil on jõudlustestid ka eraldi eesmärgina välja toodud. Data push aga on üks spetsiifiline feature, mille me lisame küll pärast ametlikku tähtaega, kuid enne etapi kaitsmist. Siis teeme ka uue tagi, ega muuda siia juba kirjutatut, vaid lisame lõppu juurde.
+Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Näiteks data push selle lisame pärast ametlikku tähtaega, kuid enne etapi kaitsmist. Siis teeme ka uue tagi, ega muuda siia juba kirjutatut, vaid lisame lõppu juurde.
 
 Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
