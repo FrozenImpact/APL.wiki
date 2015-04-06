@@ -79,7 +79,7 @@ on olemas, funktsioon getCategoriesInPopularityOrder() tagastab agregeeritud and
 
 ✗ Andmete surumine (data push)
 
-Pole veel lõpetatud.
+Pole veel tehtud.
 
 ✓ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 
