@@ -67,15 +67,15 @@ Neljandaks etapiks pidid [projektiplaani kohaselt](https://github.com/FrozenImpa
 
 ✓ Andmete salvestamine andmebaasi
 
-a
+on olemas, selle jaoks on db kaustas sql_functions failis olemas funktsioonid addUser(...), addPost(...) ja addComment(), mis on ka projekti failides implementeeritud 
 
 ✓ Andmebaasi andmete esitamine (sh. JOIN lause)
 
-a
+on olemas, JOIN lause esineb näiteks funktsioonis getAllPosts(...)
 
 ✓ Agregeeritud andmete esitamine
 
-a
+on olemas, funktsioon getCategoriesInPopularityOrder() tagastab agregeeritud andmed, mida kasutatakse lehel kategooriate esitamiseks populaarsuse (postituste arvu) järjekorras.
 
 ✗ Andmete surumine (data push)
 
@@ -83,7 +83,7 @@ a
 
 ✗ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 
-a
+Kuna Google PageSpeed näitas, et meie lehe desktopi versioon sai 87 punkti 100-st, siis ei hakanud selle järgi muudatusi tegema, sest telefoni versiooni arendamisega me praegu ei tegele.
 
 Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnestunud kõiki püstitatud eesmärke täita. Nendest viimase saame ära teha viimases etapis, kus meil on jõudlustestid ka eraldi eesmärgina välja toodud. Data push aga on üks spetsiifiline feature, mille me lisame küll pärast ametlikku tähtaega, kuid enne etapi kaitsmist. Siis teeme ka uue tagi, ega muuda siia juba kirjutatut, vaid lisame lõppu juurde.
 
