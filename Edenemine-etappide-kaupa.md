@@ -79,7 +79,7 @@ on olemas, funktsioon getCategoriesInPopularityOrder() tagastab agregeeritud and
 
 ✗ Andmete surumine (data push)
 
-Pole veel tehtud.
+~~Pole veel tehtud.~~ Vt. paar lõiku edasi.
 
 ✓ Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?)
 
@@ -89,7 +89,15 @@ Selle etapiga juhtus nii, et asjad jäid viimasele minutile, mistõttu ei õnnes
 
 Peagi lisame uuendatud prokjekti ka [testkeskkonda](http://utstudentforum.azurewebsites.net/).
 
-Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4)
+~~Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4)~~
+
+EDIT: 
+
+✓ Andmete surumine (data push)
+
+Javaskript värskendab postituste/kommentaaride loetelu perioodiliselt, mis tähendab, et kasutaja ei pea kogu lehte ise käsitsi uuesti laadima. Kõik muudatused, mis muud kasutajad tegid meie lehele, alates kasutaja esmasest lehe laadimisest, ilmuvad koheselt tema ekraanile.
+
+Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fix)
 
 #Etapp 5
 
