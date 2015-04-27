@@ -103,13 +103,13 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 
 [Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) ei olnudki meil selleks etapiks eriti midagi plaanitud. Sestap otsustasime kasutada aega, et parandada [css/html kehtivust](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus). Selle kirjapanekuks ja valepositiivsete kirjelduseks tegime ka selle [wikilehe] (https://github.com/FrozenImpact/APL/wiki/Kehtivus). Mõistagi lõpetasime ka muid pooleliolevaid asju, nagu projektiplaanis öeldud. Mis me aga valmis saime, on järgmised:
 
--faceooki sisselogimise täiustused, nüüd esinevad vead tunduvalt vähem sagedasti
--tekstikastidele ülejäänud lehega kokkusobiv disain, seal, kus seda veel ei olnud
--profiilileht
--facebookiga sisseloginutel on nime kõrval nüüd facebooki ikoon
--loobusime otsingu eelvaatest
--päringu teostamise ajal kuvatakse kasutajale sõna "Loading...", mitmetes kohtades, kus on aeganõudvad päringud
--alustasime upvote süsteemi implementeerimist
+- faceooki sisselogimise täiustused, nüüd esinevad vead tunduvalt vähem sagedasti
+- tekstikastidele ülejäänud lehega kokkusobiv disain, seal, kus seda veel ei olnud
+- profiilileht
+- facebookiga sisseloginutel on nime kõrval nüüd facebooki ikoon
+- loobusime otsingu eelvaatest
+- päringu teostamise ajal kuvatakse kasutajale sõna "Loading...", mitmetes kohtades, kus on aeganõudvad päringud
+- alustasime upvote süsteemi implementeerimist
 
 Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)
 
