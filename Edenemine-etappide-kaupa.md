@@ -110,6 +110,7 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 - loobusime otsingu eelvaatest
 - päringu teostamise ajal kuvatakse kasutajale sõna "Loading...", mitmetes kohtades, kus on aeganõudvad päringud
 - alustasime upvote süsteemi implementeerimist
+- postitused on grupeeritud 10 kaupa lehekülgedele
 
 Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)
 
