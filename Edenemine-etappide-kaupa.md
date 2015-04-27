@@ -101,9 +101,9 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 
 #Etapp 5
 
-[Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) ei olnudki meil selleks etapiks eriti midagi plaanitud. Sestap otsustasime kasutada aega, et parandada [css/html kehtivust](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus). Selle kirjapanekuks ja valepositiivsete kirjelduseks tegime ka selle [wikilehe] (https://github.com/FrozenImpact/APL/wiki/Kehtivus). Mõistagi lõpetasime ka muid pooleliolevaid asju, nagu projektiplaanis öeldud. Mis me aga valmis saime, on järgmised:
+[Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) ei olnudki meil selleks etapiks eriti midagi plaanitud. Sestap otsustasime kasutada aega, et parandada [css/html kehtivust](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus). Selle kirjapanekuks ja valepositiivsete kirjelduseks tegime ka selle [wikilehe] (https://github.com/FrozenImpact/APL/wiki/Kehtivus). Lisaks veel:
 
-- faceooki sisselogimise täiustused, nüüd esinevad vead tunduvalt vähem sagedasti
+- faceooki sisselogimise täiustused, nüüd esinevad vead märgatavalt vähem sagedasti
 - tekstikastidele ülejäänud lehega kokkusobiv disain, seal, kus seda veel ei olnud
 - profiilileht
 - facebookiga sisseloginutel on nime kõrval nüüd facebooki ikoon
