@@ -19,7 +19,7 @@ Mõnes rakenduse vaates leiab ka muid vigu.
 
 ### Lahusus
 
-######Valdav osa javaskriptist ja JQerist paikneb eraldi failides:
+#####Valdav osa javaskriptist ja JQerist paikneb eraldi failides:
 
 - extended_features.js - perioodiliselt käivad funktsioonid nagu näiteks data push ja veebiühenduse kontroll ning offline andmete salvestamine küpsistesse
 - script_for_all_pages.js - ainete filter paremal, vajalik mistahes lehel v.a. meldimise leht
@@ -27,9 +27,9 @@ Mõnes rakenduse vaates leiab ka muid vigu.
 
 vaid üksikuid javaskripti juppe võib leida ka onClick="" atribuudina html elementide küljes
 
-######CSS on kõik eraldy failis styles.css, html atribuudina leidub mõnes kohas vaid teksti valgeks värvimine
+#####CSS on kõik eraldy failis styles.css, html atribuudina leidub mõnes kohas vaid teksti valgeks värvimine
 
-######Kõik skriptid on serveripoolsed, väljaarvatud küpsistesse mustandi salvestamine, mida me ei ole eraldi faili pannud, sest nii on mugavam asju hallata. 
+#####Kõik skriptid on serveripoolsed, väljaarvatud küpsistesse mustandi salvestamine, mida me ei ole eraldi faili pannud, sest nii on mugavam asju hallata. 
 
 Veebilehe üldine skelett html kujul põhiliselt on failis index.php, kogu veebilehe navigatsioon toimub GET päringutega sellele samale lehele. Ülejäänud php failid on serveripoolsed skriptid, koos mõne html jupikesega. Väljaarvatud logon.php, mis sisaldab ainult sisselogimisdialoogi.
 
