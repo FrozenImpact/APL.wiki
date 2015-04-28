@@ -109,8 +109,8 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 - facebookiga sisseloginutel on nime kõrval nüüd facebooki ikoon
 - loobusime otsingu eelvaatest
 - päringu teostamise ajal kuvatakse kasutajale sõna "Loading...", mitmetes kohtades, kus on aeganõudvad päringud
-- alustasime upvote süsteemi implementeerimist
-- postitused on grupeeritud 10 kaupa lehekülgedele
+- alustasime upvote süsteemi implementeerimist, hetkel funktsionaalselt töötab, kuid graafika puudub
+- postitused on grupeeritud 10 kaupa lehekülgedele nii foorumi avalehtedel, otsingutulemuste lehel ja profiililehel
 
 Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)
 
