@@ -112,8 +112,9 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 - alustasime upvote süsteemi implementeerimist, hetkel funktsionaalselt töötab, kuid graafika puudub
 - postitused on grupeeritud 10 kaupa lehekülgedele nii foorumi avalehtedel, otsingutulemuste lehel ja profiililehel
 
-Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)
+~~Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)~~
 
+Post-deadline-fix tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5_fix)
 #Etapp 6
 
 #Etapp 7
