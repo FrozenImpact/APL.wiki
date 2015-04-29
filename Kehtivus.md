@@ -8,10 +8,8 @@
 
 Valepositiivsed: 
 
-- Kõik vead, mis on seotud sellega, et linkides on kirjutatud tühik "%20" asemel. See ei ole siiamaani probleeme tekitanud, ning selleks vajalik parandus oleks lihtsalt elementaarse stringi otsi-asenda meetodi kopeerimine igale poole, ning see teeks koodi tarbetult keeruliseks.
-- Nõutakse ka $_GET päringute escape-imist "& amp ;" sümboliga (no spaces), kuid ka selle parandus oleks puhtmehhaaniline, ning ebavajalik selles projekti arengujärgus.
-
-Mõnes rakenduse vaates leiab ka muid vigu.
+- Meie lehel esineb tühik sõne "%20" asemel.
+- Urlide $_GET päringutes pole "& amp ;" sümboleid.
 
 ### Google pagespeed
 
