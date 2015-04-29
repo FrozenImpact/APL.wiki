@@ -105,12 +105,13 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 
 - faceooki sisselogimise täiustused, nüüd esinevad vead märgatavalt vähem sagedasti
 - tekstikastidele ülejäänud lehega kokkusobiv disain, seal, kus seda veel ei olnud
-- profiilileht
+- profiilileht, kasutaja tegevuse ajalooga
 - facebookiga sisseloginutel on nime kõrval nüüd facebooki ikoon
 - loobusime otsingu eelvaatest
 - päringu teostamise ajal kuvatakse kasutajale sõna "Loading...", mitmetes kohtades, kus on aeganõudvad päringud
-- alustasime upvote süsteemi implementeerimist, hetkel funktsionaalselt töötab, kuid graafika puudub
+- kasutaja saab ühe korra anda poolt või vastuhääle postitusele või kommentaarile
 - postitused on grupeeritud 10 kaupa lehekülgedele nii foorumi avalehtedel, otsingutulemuste lehel ja profiililehel
+- kasutaja kogu postituste/kommentaaride arv on kirjas paremal üleval ja profiililehel
 
 ~~Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)~~
 
