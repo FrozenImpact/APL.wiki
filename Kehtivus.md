@@ -9,7 +9,7 @@
 Valepositiivsed: 
 
 - Meie lehel esineb tühik sõne "%20" asemel.
-- Urlide $_GET päringutes pole "& amp ;" sümboleid.
+- Urlide $_GET päringutes on "&", "& amp ;" asemel.
 
 ### Google pagespeed
 
