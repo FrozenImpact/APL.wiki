@@ -12,10 +12,8 @@
 
 ### Lahusus
 
-#####CSS on kõik eraldy failis styles.css
-
-#####Valdav osa javaskriptist ja JQerist paikneb eraldi failides:
-
-#####HTML skelett on failis index.php, sisu sõltub $_GET päringutest, ning tehakse erinevate php ja javascript skriptidega vastavalt kasutaja tegevusele.
+- CSS on kõik eraldy failis styles.css
+- Valdav osa javaskriptist on eraldi .js failides
+- HTML skelett on failis index.php, sisu sõltub $_GET päringutest, ning tehakse erinevate php ja javascript skriptidega vastavalt kasutaja tegevusele.
 
 
