@@ -13,7 +13,7 @@
 ### Lahusus
 
 - CSS on kõik eraldy failis styles.css
-- Valdav osa javaskriptist on eraldi .js failides
+- Valdav osa javaskriptist on eraldi .js failides. Väljaarvatud kohad, kus on vaja kasutada php koodi javaskripti sees ja kohad, kus trükitaske javaskript php echo'ga, vastavalt php if-else harule.
 - HTML skelett on failis index.php, sisu sõltub $_GET päringutest, ning luuakse erinevate php ja javascript skriptidega vastavalt kasutaja tegevusele.
 
 
