@@ -13,7 +13,7 @@
 ### Lahusus
 
 - CSS on kõik eraldy failis styles.css
-- Valdav osa javaskriptist on eraldi .js failides. Väljaarvatud kohad, kus on vaja kasutada php koodi javaskripti sees ja kohad, kus trükitaske javaskript php echo'ga, vastavalt php if-else harule.
+- Valdav osa javaskriptist on eraldi .js failides. Väljaarvatud kohad, kus on vaja kasutada php koodi javaskripti sees ja kohad, kus trükitaske javaskript php echo'ga, vastavalt php if-else harule. Funktsioon "perioodiliselt_tehtav()" saab erineva sisu, vastavlt sellele, milline php fail on avatud, kuid selle väljakutsumine toimub extended_features.js failis.
 - HTML skelett on failis index.php, sisu sõltub $_GET päringutest, ning luuakse erinevate php ja javascript skriptidega vastavalt kasutaja tegevusele.
 
 
