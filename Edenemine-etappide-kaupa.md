@@ -116,6 +116,9 @@ Uus tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_4_fi
 ~~Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5)~~
 
 Post-deadline-fix tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_5_fix)
+
+Kehtivuse uuendused pole selles tagis.
+
 #Etapp 6
 
 #Etapp 7
