@@ -131,4 +131,6 @@ Automaattestide aruanne: https://github.com/FrozenImpact/APL/wiki/Automaattestid
 
 Jõudlustesti aruanne: https://github.com/FrozenImpact/APL/wiki/J%C3%B5udlustestide-aruanne
 
+Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks kasutage eelmise etapi viimast tagi.
+
 #Etapp 7
