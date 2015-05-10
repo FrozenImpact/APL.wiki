@@ -123,11 +123,7 @@ Uusimad kehtivuse uuendused pole selles tagis.
 
 Kuuendaks etapiks on [Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan#etapp-6) plaanis läbi viia automaattestid ja jõuslustestid. Seda me ka tegime, ning vastavalt [aine kodulehel](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) toodud juhistele, kirjutasime ka aruanded.
 
-###Automaattestid
-
 Automaattestide aruanne: https://github.com/FrozenImpact/APL/wiki/Automaattestide-aruanne
-
-###Jõudlustestid
 
 Jõudlustesti aruanne: https://github.com/FrozenImpact/APL/wiki/J%C3%B5udlustestide-aruanne
 
