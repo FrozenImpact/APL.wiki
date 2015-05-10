@@ -1,1 +1,1 @@
-http://www.autoitscript.com/files/autoit3/autoit-v3-setup.exe
+Automaattestide tegemiseks kasutasime AutoIt tarkvara: http://www.autoitscript.com/files/autoit3/autoit-v3-setup.exe
