@@ -7,7 +7,11 @@ Testid: https://onedrive.live.com/redir?resid=8DFC0FCEEC2E9A67!202&authkey=!AEx1
 Testid katavad kõiki järgmisi tingimusi: 
 
 -- Testid katavad minimaalselt nõutud funktsionaalsust
+
 -- Testid sisaldavad igas sammus sisulisi kontrolle, e.g. ei navigeeri lihtsalt rakenduses ringi vaid kontrolliva operatsiooni sooritamise järgselt kas operatsioon sooritati edukalt.
+
 -- Teste saab korduvalt käivitada (e.g. seisundit muutvad operatsioonid tühistatakse pärast testide läbimist)
+
 -- Teste saab käivitada skriptitud formaadis
+
 -- Testide läbimisel koostatakse raport testi tulemite kohta.
