@@ -129,8 +129,6 @@ aaa
 
 ###Jõudlustestid
 
-Jõudlustesti tulemused: https://app.loadimpact.com/load-test/ee7d37b5-6fb6-47b8-8818-a2f83d991484
-
 Jõudlustesti aruanne: https://github.com/FrozenImpact/APL/wiki/J%C3%B5udlustestide-aruanne
 
 #Etapp 7
