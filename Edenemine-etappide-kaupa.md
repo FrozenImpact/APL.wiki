@@ -121,4 +121,6 @@ Uusimad kehtivuse uuendused pole selles tagis.
 
 #Etapp 6
 
+https://app.loadimpact.com/load-test/ee7d37b5-6fb6-47b8-8818-a2f83d991484
+
 #Etapp 7
