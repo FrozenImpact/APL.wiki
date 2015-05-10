@@ -121,11 +121,11 @@ Uusimad kehtivuse uuendused pole selles tagis.
 
 #Etapp 6
 
-Kuuendaks etapiks on [Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan#etapp-6) plaanis läbi viia automaattestid ja jõuslustestid.
+Kuuendaks etapiks on [Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan#etapp-6) plaanis läbi viia automaattestid ja jõuslustestid. Seda me ka tegime, ning vastavalt [aine kodulehel](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) toodud juhistele, kirjutasime ka aruanded.
 
 ###Automaattestid
 
-aaa
+Automaattestide aruanne: https://github.com/FrozenImpact/APL/wiki/Automaattestide-aruanne
 
 ###Jõudlustestid
 
