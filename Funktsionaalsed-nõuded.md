@@ -1,2 +1,5 @@
 - konto loomine
-- sisselogimine
+- sisselogimine (facebook kaasaarvatud)
+- postituste/kommentaaride otsimine ning vaatamine
+- postituste/kommentaaride loomine
+- automaatne sorteerimine upvote/downvote skoori põhjal
