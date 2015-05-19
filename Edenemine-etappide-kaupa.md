@@ -155,8 +155,8 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 
 #####✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
 
-#####? [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####✓? [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
-#####? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####✓? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
 #####✗ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
