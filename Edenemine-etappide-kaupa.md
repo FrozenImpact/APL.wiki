@@ -131,32 +131,32 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 
 #Etapp 7
 
-###✗ Veebilehitsejate tugi
+#####✗ Veebilehitsejate tugi
 
--✓ Chrome (PC)
--✗ Internet Explorer (PC)
--? Safari (PC)
--? Firefox (PC)
--✓ Chrome (Telefon)
--? Internet Explorer (Telefon)
--? Safari (Telefon)
--? Android browser (Telefon)
+- ✓ Chrome (PC)
+- ✗ Internet Explorer (PC)
+- ? Safari (PC)
+- ? Firefox (PC)
+- ✓ Chrome (Telefon)
+- ? Internet Explorer (Telefon)
+- ? Safari (Telefon)
+- ? Android browser (Telefon)
 
-###✓ Aknasuuruste tugi
+#####✓ Aknasuuruste tugi
 
--✓ 1366x768 
--✓ 1024x768 
--✓ 1280x800 
--✗ 768x1024  (1st gen iPad)
--✓ 1280x1024 
--✓ 1920x1080 
--✓ 1440x900 
--✗ 320x480   (1st gen smartphones)
+- ✓ 1366x768 
+- ✓ 1024x768 
+- ✓ 1280x800 
+- ✗ 768x1024  (1st gen iPad)
+- ✓ 1280x1024 
+- ✓ 1920x1080 
+- ✓ 1440x900 
+- ✗ 320x480   (1st gen smartphones)
 
-###✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
+#####✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
 
-###? [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####? [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
-###? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
-###✗ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
+#####✗ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
