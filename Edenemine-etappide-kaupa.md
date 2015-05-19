@@ -142,8 +142,9 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 - ? Safari (Telefon)
 - ? Android browser (Telefon)
 
-#####✓ Aknasuuruste tugi
+#####✗ Aknasuuruste tugi
 
+- ✓ Kujundus on dünaamiliselt kohanduv
 - ✓ 1366x768 
 - ✓ 1024x768 
 - ✓ 1280x800 
