@@ -140,7 +140,7 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 - ✓ Chrome (Telefon)
 - ? Internet Explorer (Telefon)
 - ? Safari (Telefon)
-- ? Android browser (Telefon)
+- ✗ Android browser (Telefon)
 
 #####✗ Aknasuuruste tugi
 
