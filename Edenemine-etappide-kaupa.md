@@ -160,4 +160,4 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 
 #####✓? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
-#####✗ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
+#####✓ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
