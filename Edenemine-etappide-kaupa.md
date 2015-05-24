@@ -141,8 +141,8 @@ Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šket
 
 - ✓ Chrome (PC)
 - ✗ Internet Explorer (PC)
-- ? Safari (PC)
-- ? Firefox (PC)
+- ✓ Safari (PC)
+- ✓ Firefox (PC)
 - ✓ Chrome (Telefon)
 - ? Internet Explorer (Telefon)
 - ? Safari (Telefon)
