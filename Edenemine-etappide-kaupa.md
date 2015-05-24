@@ -131,6 +131,8 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 
 #Etapp 7
 
+[Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan) on selleks etapiks kavas täita nõuded, mida kontrollitakse projekti lõpus.
+
 #####✗ Veebilehitsejate tugi
 
 - ✓ Chrome (PC)
@@ -154,7 +156,7 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 - ✓ 1440x900 
 - ✓ 320x480*   (1st gen smartphones)
 
-*Mõnes kohas on horisontaalne scrollimine, et kasutajade postituste formaat oleks järjepidev.
+*Mõnes kohas on horisontaalne scrollimine, et kasutajade postituste vorming oleks järjepidev.
 
 #####✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
 
