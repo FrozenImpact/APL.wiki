@@ -152,9 +152,9 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 - ✓ 1280x1024 
 - ✓ 1920x1080 
 - ✓ 1440x900 
-- ✓ *320x480   (1st gen smartphones)
+- ✓ 320x480*   (1st gen smartphones)
 
-* Mõnes kohas on horisontaalne scrollimine, et kasutajade postituste formaat oleks järjepidev.
+*Mõnes kohas on horisontaalne scrollimine, et kasutajade postituste formaat oleks järjepidev.
 
 #####✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
 
