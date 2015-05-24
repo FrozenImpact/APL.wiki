@@ -132,7 +132,10 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 #Etapp 7
 
 [Projektiplaani kohaselt](https://github.com/FrozenImpact/APL/wiki/Project-plan#etapp-7) on selleks etapiks kavas täita nõuded, mida kontrollitakse projekti lõpus. Palju asju juba töötasid ilma midagi tegemata, näiteks Veebilehitseja edasi-tagasi nuppude tugi, ja enamus brausereid/ekraanisuuruseid. Peamine lisafunktsionaalsus mis me lisasime on parempoolse paneeli peitmine, kui ekraani laius on väiksem kui 800. Kasutaja saab sellisel juhul tuua käsitsi nupuga esile parempoolse paneeli, kui tal on vaja vajutada seal midagi. 
-Samuti töötab nüüd põhifunktsionaalsus ilma javascriptita, see on siis postituste/kommentaaride lugemine/tegemine.
+
+Samuti töötab nüüd põhifunktsionaalsus ilma javascriptita, see on siis postituste/kommentaaride lugemine/tegemine. Ja kasutajakonto loomine/sisselogimine.
+
+Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šketsil, nimelt loendur, mis näitab mitu vastust mingil postitusel on.
 
 #####✗ Veebilehitsejate tugi
 
