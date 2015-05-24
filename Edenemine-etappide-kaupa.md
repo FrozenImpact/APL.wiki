@@ -142,22 +142,24 @@ Kuna koodi me muudatusi ei teinud, siis pole ka uut tagi. Koodi allatõmbamiseks
 - ? Safari (Telefon)
 - ✗ Android browser (Telefon)
 
-#####✗ Aknasuuruste tugi
+#####✓ Aknasuuruste tugi
 
 - ✓ Kujundus on dünaamiliselt kohanduv
 - ✓ 1366x768 
 - ✓ 1024x768 
 - ✓ 1280x800 
-- ✗ 768x1024  (1st gen iPad)
+- ✓ 768x1024  (1st gen iPad)
 - ✓ 1280x1024 
 - ✓ 1920x1080 
 - ✓ 1440x900 
-- ✗ 320x480   (1st gen smartphones)
+- ✓ *320x480   (1st gen smartphones)
+
+* Mõnes kohas on horisontaalne scrollimine, et kasutajade postituste formaat oleks järjepidev.
 
 #####✓ Veebilehitseja edasi-tagasi nuppude tugi (ka Javascriptiga uuendatud lehtede korral)
 
-#####✓? [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####✓ [POST, GET, PUT, HEAD jt. käskude korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
-#####✓? [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+#####✓ [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
 #####✓ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
