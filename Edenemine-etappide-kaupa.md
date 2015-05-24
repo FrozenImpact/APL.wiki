@@ -148,7 +148,7 @@ Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šket
 - ? Safari (Telefon)
 - ✓ Android browser (Telefon)
 
-? on siis, kui meil pole seadet, millega testida.
+? tähendab, et meil pole seadet, millega testida.
 
 #####✓ Aknasuuruste tugi
 
@@ -171,3 +171,5 @@ Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šket
 #####✓ [URI-de korrektne kasutamine](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 
 #####✓ Põhifunktsionaalsus (st. kõik, mis ei ole mugavusfunktsionaalsus) töötab ka Javascriptita
+
+Tag link: [link](https://github.com/FrozenImpact/APL/releases/tag/Etapp_7)
