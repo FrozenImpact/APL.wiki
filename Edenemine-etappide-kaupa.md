@@ -146,7 +146,9 @@ Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šket
 - ✓ Chrome (Telefon)
 - ? Internet Explorer (Telefon)
 - ? Safari (Telefon)
-- ✗ Android browser (Telefon)
+- ✓ Android browser (Telefon)
+
+? on siis, kui meil pole seadet, millega testida.
 
 #####✓ Aknasuuruste tugi
 
