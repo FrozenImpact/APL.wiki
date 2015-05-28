@@ -137,15 +137,15 @@ Samuti töötab nüüd põhifunktsionaalsus ilma javascriptita, see on siis post
 
 Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šketsil, nimelt loendur, mis näitab mitu vastust mingil postitusel on.
 
-#####✗ Veebilehitsejate tugi
+#####✓ Veebilehitsejate tugi
 
 - ✓ Chrome (PC)
-- ✗ Internet Explorer (PC)
+- ✓ Internet Explorer (PC)
 - ✓ Safari (PC)
 - ✓ Firefox (PC)
 - ✓ Chrome (Telefon)
-- ? Internet Explorer (Telefon)
-- ? Safari (Telefon)
+- ✓ Internet Explorer (Telefon)
+- ✓ Safari (Telefon)
 - ✓ Android browser (Telefon)
 
 ? tähendab, et meil pole seadet, millega testida.
