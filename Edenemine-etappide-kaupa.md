@@ -148,8 +148,6 @@ Lõpetasime ka ühe omaduse, mis oli juba meie kõige esialgsemal projekti šket
 - ✓ Safari (Telefon)
 - ✓ Android browser (Telefon)
 
-? tähendab, et meil pole seadet, millega testida.
-
 #####✓ Aknasuuruste tugi
 
 - ✓ Kujundus on dünaamiliselt kohanduv
